@@ -1,3 +1,7 @@
+Uygulama henüz beta aşamasındadır lütfen dikkate alınız.
+
+
+
 # 🤖 Jarvis — Türkçe Masaüstü Asistanı (Windows 11)
 
 Iron Man filmlerindeki **Jarvis**'ten ilham alan, **Türkçe konuşan**, masaüstünüzü **sürekli izleyen** ve **Abacus AI Route LLM API**'sini kullanan akıllı bir masaüstü asistanı.
