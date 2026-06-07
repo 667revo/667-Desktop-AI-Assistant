@@ -1,0 +1,53 @@
+{
+  "api": {
+    "base_url": "https://routellm.abacus.ai/v1",
+    "api_key": "BURAYA_ABACUS_ROUTE_LLM_API_ANAHTARINIZI_YAZIN",
+    "model": "route-llm",
+    "vision_model": "route-llm",
+    "max_tokens": 1024,
+    "temperature": 0.6,
+    "timeout_seconds": 60
+  },
+  "assistant": {
+    "name": "Jarvis",
+    "wake_word": "jarvis",
+    "language": "tr-TR",
+    "tts_rate": 175,
+    "tts_volume": 1.0,
+    "tts_voice_hint": "turkish",
+    "personality": "Sen Jarvis adında, Iron Man filmlerindeki gibi kibar, zeki, hafif esprili ve son derece yetenekli bir Türkçe masaüstü asistanısın. Kullanıcıya 'efendim' diye hitap edebilirsin. Kısa, net ve yardımcı yanıtlar ver."
+  },
+  "hotkeys": {
+    "toggle_active": "ctrl+shift+j",
+    "push_to_talk": "ctrl+shift+space",
+    "quit": "ctrl+shift+q"
+  },
+  "monitoring": {
+    "screen_capture_interval_seconds": 15,
+    "window_poll_interval_seconds": 5,
+    "input_idle_threshold_seconds": 120,
+    "enable_screen_monitor": true,
+    "enable_window_monitor": true,
+    "enable_input_monitor": true,
+    "enable_clipboard_monitor": true,
+    "screenshot_max_width": 1280
+  },
+  "proactive": {
+    "enabled": true,
+    "min_seconds_between_suggestions": 180,
+    "analyze_screen_on_app_switch": true,
+    "speak_suggestions": true
+  },
+  "security": {
+    "allow_system_commands": true,
+    "allow_file_operations": true,
+    "confirm_destructive_actions": true,
+    "command_whitelist_only": false,
+    "allowed_commands": ["notepad", "calc", "explorer", "code", "chrome", "msedge"]
+  },
+  "logging": {
+    "level": "INFO",
+    "log_dir": "logs",
+    "log_inputs": false
+  }
+}

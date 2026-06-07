@@ -1,0 +1,31 @@
+# Jarvis Masaüstü Asistanı - Python Bağımlılıkları
+# Windows 11 64-bit için test edilmiştir. Python 3.9 - 3.12 önerilir.
+
+# --- Sesli Komut (Konuşmadan Metne) ---
+SpeechRecognition==3.10.4
+PyAudio==0.2.14            # Mikrofon erişimi (Windows için: pip install pipwin && pipwin install pyaudio)
+
+# --- Sesli Yanıt (Metinden Konuşmaya) ---
+pyttsx3==2.90             # Windows SAPI5 üzerinden Türkçe ses (offline)
+
+# --- Ekran İzleme ve Görüntü İşleme ---
+mss==9.0.1               # Hızlı ekran görüntüsü alma
+Pillow==10.4.0           # Görüntü işleme / yeniden boyutlandırma
+pyautogui==0.9.54        # Ekran/fare/klavye otomasyonu
+
+# --- Sistem ve Pencere İzleme ---
+pygetwindow==0.0.9       # Açık pencere başlıklarını okuma
+psutil==6.0.0            # Çalışan süreçleri / sistem kaynaklarını izleme
+
+# --- Girdi (Klavye/Mouse) İzleme ---
+keyboard==0.13.5         # Global klavye dinleme ve hotkey (yönetici hakları gerekebilir)
+mouse==0.7.1             # Global fare aktivitesi dinleme
+
+# --- Pano (Clipboard) ---
+pyperclip==1.9.0         # Clipboard okuma/yazma
+
+# --- System Tray (Arka Plan) ---
+pystray==0.19.5          # Sistem tepsisi simgesi ve menü
+
+# --- Route LLM API / HTTP ---
+requests==2.32.3         # Abacus AI Route LLM API çağrıları
